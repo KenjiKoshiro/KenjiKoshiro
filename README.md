@@ -2,66 +2,68 @@
 
 # Hein Htet Aung
 
-**Software Engineering Student · Full-Stack Development · Backend APIs & Databases**
+**Software Engineering Student · Full-Stack & Mobile Developer**
 
-Chiang Mai University · CAMT · Chiang Mai, Thailand
+Chiang Mai University (CAMT) · Chiang Mai, Thailand · Class of 2029
 
-[Explore my projects](https://github.com/KenjiKoshiro?tab=repositories) · [Connect on GitHub](https://github.com/KenjiKoshiro)
+[View my repositories](https://github.com/KenjiKoshiro?tab=repositories) · [Explore TELO](https://github.com/KenjiKoshiro/telo)
 
 </div>
 
----
-
 ## About me
 
-I'm Hein Htet Aung, also known as **J** and **Kenji Koshiro** online. I'm a second-year Software Engineering student at Chiang Mai University, with an expected graduation year of **2029**.
+I'm Hein Htet Aung (Kenji / J), a second-year Software Engineering student at Chiang Mai University. I build practical, mobile-first applications and enjoy connecting thoughtful interfaces with secure APIs, reliable databases and real-world integrations.
 
-I learn by building practical projects, connecting responsive interfaces with backend APIs and well-designed databases. My goal is to grow into a software engineer who builds useful, reliable applications and explains how they work.
+- Currently building **TELO** with **Beyond404**, exploring Web3 payments and escrow.
+- Focused on full-stack engineering, mobile development, databases and DevOps.
+- Interested in software engineering internships, hackathons and collaborative projects.
 
-- **Focus:** full-stack web development, REST APIs, authentication, and database systems.
-- **Exploring:** artificial intelligence, cybersecurity, cloud computing, and DevOps.
-- **Currently building:** SmartIntern, an internship resume and skills matching application.
-- **Interested in:** software engineering internships, collaborative projects, and opportunities to learn from real development teams.
+## Featured project: TELO
+
+[**TELO**](https://github.com/KenjiKoshiro/telo) · *Pay like a local. Travel with USDC.*
+
+A Thailand-first travel wallet prototype for tourists without a local bank account, developed with Beyond404 at ETHChiangmai 2026 and continuing beyond the hackathon.
+
+- Embedded wallets with Privy and test USDC on Arbitrum Sepolia.
+- Local-currency estimates and simulated national QR payment flows.
+- Protected Pay: Kleros-based escrow integration for prepaid travel bookings.
+- Web demo and Flutter mobile development.
+
+**Stack:** HTML/CSS/JavaScript · Node.js · Flutter/Dart · Supabase · Privy · Arbitrum · Solidity · Kleros
+
+Currently in development on testnet. Fiat settlement and KYC are simulated; this is not a production payment service.
+
+## Selected projects
+
+| Project | What I built | Stack |
+| :--- | :--- | :--- |
+| [TELO](https://github.com/KenjiKoshiro/telo) | Travel wallet and protected-payment prototype with Beyond404 | Node.js, Flutter, Supabase, Web3 |
+| [LumiBelle](https://github.com/KenjiKoshiro/LumiBella---Fashion-Store) | Fashion storefront demo with product catalog, search, bag and wishlist | Next.js, TypeScript, Supabase |
+| [TaskFlow](https://github.com/KenjiKoshiro/Task_Manager_Full_Stack) | Full-stack task manager with authentication, task persistence and calendar | React, Express, MongoDB |
+| [GED Study Assist](https://github.com/KenjiKoshiro/GED-Study-Assist) | Study application prototype for GED preparation | React, TypeScript, Vite |
+| [Zenith Weather](https://github.com/KenjiKoshiro/weather-dashboard) | Responsive forecast dashboard with city search, air quality and theme controls | React, TypeScript, Open-Meteo |
+| [Aurum & Noir](https://github.com/KenjiKoshiro/AURUM-NOIR-Restaurant) | Fine-dining website with responsive UI and interactive menus | React, Vite, Tailwind CSS |
+
+**Academic project:** SmartIntern, an internship resume and skills-matching application exploring relational database design, rule-based matching and backend APIs.
 
 ## Technical toolkit
 
 | Area | Technologies |
-| --- | --- |
-| Languages | Java, JavaScript, TypeScript, SQL, HTML, CSS; learning Python through projects |
+| :--- | :--- |
+| Languages | Java, JavaScript, TypeScript, Dart, SQL, HTML, CSS; learning Python and Solidity |
 | Frontend | React, Next.js, Vite, Tailwind CSS, EJS |
-| Backend | Node.js, Express.js, FastAPI, REST APIs, JWT authentication |
-| Databases & services | MySQL, MongoDB, Supabase, Firebase |
-| Development & deployment | Git, GitHub, VS Code, IntelliJ IDEA, npm, Postman, Vercel, Render |
+| Mobile | Flutter, Dart, Android SDK |
+| Backend | Node.js, Express.js, REST APIs, FastAPI, JWT authentication |
+| Databases | PostgreSQL, Supabase, MySQL, MongoDB |
+| Web3 | Arbitrum Sepolia, Privy, test USDC, Kleros |
+| Tools & deployment | Git, GitHub, npm, esbuild, Gradle, Postman, Vercel, Railway, Render |
 
-## Selected projects
+## What I'm working toward
 
-| Project | Overview | Stack |
-| --- | --- | --- |
-| [LumiBelle Fashion Store](https://github.com/KenjiKoshiro/LumiBella---Fashion-Store) | Fashion storefront with product browsing, cart, wishlist, and Supabase-backed catalog data. | Next.js, TypeScript, Supabase |
-| [Atmos Weather Dashboard](https://github.com/KenjiKoshiro/weather-dashboard) | Weather dashboard with city search, forecasts, geolocation, and light/dark themes. | React, TypeScript, Vite, Tailwind CSS, WeatherAPI |
-| [GED Study Assist](https://github.com/KenjiKoshiro/GED-Study-Assist) | Study application created to support GED preparation. | React, TypeScript, Vite, Supabase |
-| [Aurum Noir](https://github.com/KenjiKoshiro/AURUM-NOIR-Restaurant) | Restaurant website project focused on a polished web experience. | Web development |
+- Building complete applications with maintainable code, thoughtful UX and verifiable functionality.
+- Strengthening data structures, algorithms, backend development and database design.
+- Learning cloud deployment, application security, mobile engineering and practical AI.
 
-## In development: SmartIntern
+## Connect
 
-**SmartIntern — Internship Resume Analyst** is my database-system final project. It aims to help internship applicants compare their skills with company requirements and understand where they can improve.
-
-- Rule-based skill matching and match scores.
-- Missing-skill feedback for applicants.
-- Application status tracking.
-- SQL queries for top matches, skill gaps, and application counts by status.
-
-**Stack:** React + Vite · Python + FastAPI · MySQL
-
-I'm developing the project with particular attention to backend APIs, relational database design, and the flow of data between the frontend, backend, and database.
-
-## Learning & next steps
-
-I'm strengthening my foundation in data structures and algorithms, object-oriented programming, and SQL while building applications I can test and explain. Next, I want to deepen my backend development skills and explore cloud deployment, security, and practical AI applications.
-
-## Let's connect
-
-I'm interested in internship opportunities and collaborations where I can contribute, learn, and build useful software.
-
-Find me on [GitHub @KenjiKoshiro](https://github.com/KenjiKoshiro).
-
+I'm open to learning opportunities, internships and collaborations. Find me on [GitHub @KenjiKoshiro](https://github.com/KenjiKoshiro).
